@@ -19,7 +19,7 @@ def lcm(a, b):
         return a
     return abs(a * b) // gcd(a, b)
 
-@app.route('/sarkarshiponb_gmail_com', methods=['GET'])
+@app.route('/shahidulislam401717_gmail_com', methods=['GET'])
 def calculate_lcm():
     try:
         # Get parameters from query string
